@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Data Filler</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 12px;
+        width: 240px;
+      }
+      input,
+      button {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 8px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+      }
+      button {
+        background: #4a90e2;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+      button:disabled {
+        background: #999;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>🔒 Data Filler</h3>
+    <input type="password" id="key" placeholder="Enter decryption key" />
+    <button id="unlock">Unlock</button>
+    <button id="fill" disabled>Fill Form</button>
+
+    <script src="lib/crypto-js.js"></script>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

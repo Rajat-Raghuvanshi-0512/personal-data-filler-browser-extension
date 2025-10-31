@@ -1,0 +1,16 @@
+{
+  "name": "personal-data-filler",
+  "version": "1.0.0",
+  "main": "content.js",
+  "scripts": {
+    "generate-env": "node utils/envLoader.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.2.3"
+  }
+}

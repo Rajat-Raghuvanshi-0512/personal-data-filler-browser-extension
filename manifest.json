@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Personal Data Filler",
+  "version": "1.0",
+  "description": "Auto-fill personal data in forms using local .env values.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["lib/*.js", "utils/*.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
